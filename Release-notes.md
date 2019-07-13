@@ -38,12 +38,6 @@ Release Date: 20190713
 | Docker CE     | 17.03.2       |
  
 
-## Others
-
-| Component     | Version.      |
-| ------------- | ------------- |
-| OpenJDK       | 1.8.0.131     |
-| HAProxy       | 1.5          |
 
 # 3. Known Issues
 
