@@ -3,9 +3,7 @@
 Release Date: 20190813
 
 
-# 1. Overview
-
-## Changes
+## 1. Changes
 
 * RAF Visualization Framework container for  Diane (UIC-1759)
 * Single Sign On support for RVF (UIC-1783)
@@ -30,19 +28,18 @@ Release Date: 20190813
   
 
 
-# 2. Component List
+##  2. Component List
 
-## HortonWorks HDP Platform
 
 | Component     | Version     |
 | ------------- | ------------- |
 | HDP          | 3.1.0       |
-| BPL|6.1.0|
+| BPL|[6.1.0](https://github.com/Guavus/base-platform-provisioner/wiki/Release-Notes/bf124565c5c16c7297310594e8db972599fd5d3e)|
 
 
 
 
-# 3. Known Issues
+## 3. Known Issues
 
 *    RAFD-1722 - CDAP -> KNOX -> Getting timeout exception randomly on cdap UI
 *    RAFD-1723 - CDAP -> knox -> on UI randomly getting 401 exception, then we need to restart knox to remove exception
@@ -62,7 +59,7 @@ Release Date: 20190813
 
 
 
-# 4. Artifact and Documents List
+##  4. Artifact and Documents List
 
 | Artifact     | Description   |
 | ------------- | ------------  |  
@@ -71,8 +68,6 @@ Release Date: 20190813
 | docker tar   | /data/raf/3.7.1/docker|
 
 
-
-### BPL supported version link : [BPL6.1.0](https://github.com/Guavus/base-platform-provisioner/wiki/Release-Notes/bf124565c5c16c7297310594e8db972599fd5d3e)
 
  
 
