@@ -53,8 +53,7 @@ Release Date: 20190813
 
 # 3. Known Issues
 
-* On HDP 3.1 cdap cli not working. (RAFD-1509)
-* Hive source and sink plugin are not working. (RAFD-1513)
+* 
 
 # 4. Artifact and Documents List
 
