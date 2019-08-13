@@ -53,6 +53,10 @@ Release Date: 20190813
 
 # 3. Known Issues
 
+*    RAFD-1722 - CDAP -> KNOX -> Getting timeout exception randomly on cdap UI
+*    RAFD-1723 - CDAP -> knox -> on UI randomly getting 401 exception, then we need to restart knox to remove exception
+*    CDAP - KNOX -> UI is very slow 
+
 * 
 
 # 4. Artifact and Documents List
