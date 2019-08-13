@@ -72,8 +72,8 @@ Release Date: 20190813
 
 
 
-# BPL supported version link  
-https://github.com/Guavus/base-platform-provisioner/wiki/Release-Notes/bf124565c5c16c7297310594e8db972599fd5d3e
+### BPL supported version link : [BPL6.1.0](https://github.com/Guavus/base-platform-provisioner/wiki/Release-Notes/bf124565c5c16c7297310594e8db972599fd5d3e)
+
  
 
 
