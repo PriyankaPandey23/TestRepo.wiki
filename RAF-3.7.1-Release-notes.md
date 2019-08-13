@@ -62,10 +62,14 @@ Release Date: 20190813
 ##  4. Artifact and Documents List
 
 | Artifact     | Description   |
-| ------------- | ------------  |  
-| rpm            | /data/raf/3.7.1/release|
-| RAF documentation  | /data/raf/3.7.1/docs |
-| docker tar   | /data/raf/3.7.1/docker|
+| ------------- | ------------  | 
+|raf-provisioner|/data/raf/3.7.1/release|
+|cdap-build|/data/raf/cdap-build/5.1.206/release|
+|cdap-plugins-enterprise|/data/raf/cdap-plugins-enterprise/6.0.0_2.10.4/release|
+| cdap-raf-community-plugins|/data/raf/cdap-raf-community-plugins/6.0.0_2.10.4/release|
+| docs  | /data/raf/3.7.1/docs |
+| docker   | /data/raf/3.7.1/docker|
+|tar|/data/raf/3.7.1/tars|
 
 
 
