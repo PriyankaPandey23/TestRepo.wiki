@@ -64,8 +64,10 @@ Release Date: 20190813
 *    RP-2966 - ToGraph plugin skips all the Edge vertex relation vertex properties if vertex properties of an edge vertex relation is not given in multiple relation. 
 *    RP-2965 - ToGraph plugin deployed successfully without vertex properties even through it is required.
 *    UIC-1756 - Custom SQL in Metrics field of Line Chart is not working with Hive Table 
-*    RAF-330 - AFE installation fails while running ansible script 
-*    RAF-630 - [AFE][Backend] User is unable to write the data into the hive database using the feature selection
+*    RAF-330 - AFE installation fails while running ansible script
+*    RAF-630 - [AFE][Backend] User is unable to write the data into the hive database using the feature selection 
+*    RAF-1055 - Feature Extraction pipeline is not running on HDP 3.1 
+
   
 
 
