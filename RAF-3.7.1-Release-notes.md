@@ -51,6 +51,7 @@ Release Date: 20190813
  
 
 
+
 # 3. Known Issues
 
 *    RAFD-1722 - CDAP -> KNOX -> Getting timeout exception randomly on cdap UI
