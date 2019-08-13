@@ -58,12 +58,14 @@ Release Date: 20190813
 *    RAFD-1725 - CDAP - KNOX -> UI is very slow 
 *    RAFD-1561 - CDAP HDP 3.1 : ADLS wrangler not working for using jceks option 
 *    RAFD-1629 - On CDAP UI, record count for hive source plugin showing incorrect 
+*    RAFD-1608 - On schedule the pipeline, getting error like "co.cask.cdap.common.ServiceUnavailableException" and pipeline failed in 3 secs
 *    UIC-1921 - RVF: Not able to save annotation layer in line chart if WALKME option is enabled and placed at bottom 
 *    RP-2966 - ToGraph plugin skips all the Edge vertex relation vertex properties if vertex properties of an edge vertex relation is not given in multiple relation. 
 *    RP-2965 - ToGraph plugin deployed successfully without vertex properties even through it is required.
 *    UIC-1756 - Custom SQL in Metrics field of Line Chart is not working with Hive Table 
 *    RAF-330 - AFE installation fails while running ansible script 
 *    RAF-630 - [AFE][Backend] User is unable to write the data into the hive database using the feature selection
+  
 
 
 
